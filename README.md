@@ -61,4 +61,11 @@ License: CC BY 4.0
 
 ## Author
 
+## Analizin Sınırlılıkları
+
+- Veri seti Aralık 2010 ile 9 Aralık 2011 arasındaki kayıtları içermektedir. Bu nedenle Aralık 2011 tam bir ayı temsil etmemektedir.
+- CustomerID bilgisi eksik olan kayıtlar genel satış analizinde korunmuş, müşteri analizlerinde hariç tutulmuştur.
+- Ürün maliyetleri bulunmadığı için hesaplanan gelir değerleri kârı değil, satış gelirini ifade etmektedir.
+- Tekrar satın alma oranı, yalnızca veri setinde gözlemlenen dönem içerisindeki müşteri davranışını göstermektedir.
+
 Independent educational portfolio project.
